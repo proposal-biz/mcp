@@ -77,36 +77,43 @@ Create a personal API key from your Proposal.Biz account's API key settings and 
 
 **Security:** Keep API keys private. Never commit a real Proposal.Biz API key to a Git repository, configuration shared with others, or public code.
 
-## Available Proposal.Biz MCP Tools
+## What you can do with Proposal.biz
 
-The Proposal.Biz MCP server currently provides tools for interacting with the Proposal.Biz account and creating business documents.
+Connect Proposal.biz to your AI assistant and ask for the document you need in plain words. The assistant uses these tools behind the scenes, so you never call them yourself.
 
-### `create_proposal`
+### Create documents
 
-Creates a new Proposal.Biz document from a title and Markdown content.
+| Tool | What it does for you |
+| --- | --- |
+| `create_proposal` | Turns your notes, a call summary or a short brief into a finished proposal, quote, SOW, contract, pitch deck or webpage. Proposal.biz writes and designs the pages in your brand, and you watch it build live in the chat. |
+| `initialize_chat` | Starts each Proposal.biz conversation with your request, so the assistant follows the right steps for sales documents from the first message. |
 
-Supported output types include:
+### Refine and review
 
-* `document` — business proposals, SOWs, NDAs, consulting documents, and other documents
-* `presentation` — pitch decks and business presentations
-* `webpage` — proposal and business content intended for web presentation
+| Tool | What it does for you |
+| --- | --- |
+| `edit_proposal` | Changes a document you already made. Say "shorten the intro" or "add a second pricing option", and the same document updates. No duplicate copies. |
+| `get_proposal_outline` | Lists a document's pages by number and name, so you can point to "page 3" or "the pricing page" when you ask for a change. |
+| `get_proposal_status` | Tells you whether a document is still being written, being edited, ready or failed. |
+| `open_proposal` | Opens a document next to the chat, so you can read it and click any page to ask for a change. |
 
-The default output type is `document`.
+### Find and reuse your work
 
-Creating a document requires the `write:proposals` permission.
+| Tool | What it does for you |
+| --- | --- |
+| `list_documents` | Shows your recent documents with their status and an edit link. |
+| `search_past_work` | Finds earlier proposals and conversations, so you can reuse a winning structure, scope or pricing table. |
 
-### `get_user_profile`
+### Your brand and account
 
-Returns information about the connected Proposal.Biz user, including:
+| Tool | What it does for you |
+| --- | --- |
+| `check_website` | Checks whether your workspace already knows your company website. Proposal.biz takes your logo, colors and service descriptions from it. |
+| `set_website` | Saves your company website, so every new document matches your brand. You can also skip it. |
+| `account` | Shows your plan, the AI credits you have left and which features you can use, such as PDF export or a custom domain. |
+| `get_profile` | Confirms which Proposal.biz account and workspace are connected. |
 
-* Name
-* Email
-* Active organization
-* User role
-
-### `get_profile`
-
-Returns the stable Proposal.Biz account profile associated with the connected client.
+Two more tools, `get_card_state` and `get_viewer`, only power the live document card in the chat. Your assistant doesn't use them directly.
 
 ## Example Prompts for Agentic AI Chatbot
 

@@ -1,8 +1,8 @@
 {
   "name": "proposal-biz",
-  "displayName": "Proposal.biz for Grok Bot",
-  "version": "1.0.0",
-  "description": "Create business proposals, statements of work, contracts, NDAs, and pitch decks from Grok Bot. Generate structured business documents with Proposal.biz, then open them in the Proposal.biz builder for further editing and refinement using its interactive document designer.",
+  "displayName": "Proposal.biz",
+  "version": "1.1.0",
+  "description": "Plugin that includes the Proposal.biz MCP server and Skills for proposals, quotes, SOWs and contracts",
   "author": {
     "name": "Proposal.biz",
     "email": "hello@proposal.biz"
@@ -12,24 +12,15 @@
   "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
-    "proposal-biz-grok-bot",
-    "grok-bot-mcp",
-    "proposal-biz-mcp",
+    "proposal-biz",
+    "proposal.biz",
     "proposals",
-    "free-proposal-generator",
-    "ai-proposals",
-    "proposal-software",
-    "business-documents",
-    "document-automation",
-    "statements-of-work",
+    "quotes",
     "sow",
     "contracts",
-    "nda",
     "pitch-decks",
-    "sales",
-    "sales-enablement",
-    "agencies",
-    "consulting",
-    "proposal-biz"
-  ]
+    "sales-documents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
 }
