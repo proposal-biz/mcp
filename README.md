@@ -1,8 +1,10 @@
 # Proposal.Biz MCP for AI Agentic Chat Bot
 
+Turn call notes and briefs into branded proposals, quotes, SOWs, and contracts in Proposal.biz.
+
 **Proposal.Biz** connects with **any AI chatbot* through a hosted **Model Context Protocol (MCP) server**, allowing developers, consultants, agencies, sales teams, and business professionals to create professional business documents directly from AI bots.
 
-With the Proposal.Biz MCP integration, you can generate **business proposals, statements of work (SOWs), NDAs, consulting proposals, marketing proposals, pitch decks, and other client-facing documents**, then open the generated content in the Proposal.Biz builder for further editing and refinement.
+With the Proposal.Biz MCP integration, you can generate **business proposals, quotes, statements of work (SOWs), contracts, NDAs, consulting proposals, marketing proposals, pitch decks, and other client-facing documents**, then open the generated content in the Proposal.Biz builder for further editing and refinement.
 
 **Website:** proposal.biz
 **MCP endpoint:** `https://app.proposal.biz/api/mcp`
