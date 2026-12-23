@@ -1,8 +1,8 @@
 {
   "name": "proposal-biz",
   "displayName": "Proposal.biz",
-  "version": "1.1.0",
-  "description": "Plugin that includes the Proposal.biz MCP server and Skills for proposals, quotes, SOWs and contracts",
+  "version": "1.1.1",
+  "description": "Turn call notes and briefs into branded proposals, quotes, SOWs, and contracts in Proposal.biz.",
   "author": {
     "name": "Proposal.biz",
     "email": "hello@proposal.biz"
@@ -15,6 +15,7 @@
     "proposal-biz",
     "proposal.biz",
     "proposals",
+    "quote",
     "quotes",
     "sow",
     "contracts",
